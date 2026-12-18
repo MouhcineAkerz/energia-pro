@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ENERGIA PRO, supervision temps réel d'un parc éolien">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a22"/>
+      <stop offset="1" stop-color="#07121a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#45e4c3" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#45e4c3" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t{font-family:'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .r1{transform-origin:930px 120px;animation:spin 6s linear infinite}
+      .r2{transform-origin:1040px 150px;animation:spin 8s linear infinite}
+      .r3{transform-origin:1130px 110px;animation:spin 7s linear infinite}
+      @media (prefers-reduced-motion:reduce){.r1,.r2,.r3{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#1e3a44"/>
+  <!-- logo -->
+  <rect x="60" y="62" width="52" height="52" rx="12" fill="#45e4c3"/>
+  <path d="M90 70 L76 92 H88 L83 107 L100 84 H88 Z" fill="#07121a"/>
+  <text x="128" y="103" class="t" font-size="40" font-weight="800" fill="#45e4c3" letter-spacing="3">ENERGIA PRO</text>
+  <text x="62" y="160" class="t" font-size="30" font-weight="700" fill="#e8f1f2">Supervision temps réel d'un parc éolien</text>
+  <text x="62" y="198" class="t" font-size="19" fill="#8fb0b8">MQTT → Redis Streams → MongoDB · ESP32 · Machine learning · Assistant IA</text>
+  <g class="t" font-size="15" font-weight="600">
+    <rect x="62" y="226" width="96" height="32" rx="16" fill="#123039"/><text x="110" y="247" text-anchor="middle" fill="#45e4c3">Python</text>
+    <rect x="168" y="226" width="86" height="32" rx="16" fill="#123039"/><text x="211" y="247" text-anchor="middle" fill="#60a5fa">MQTT</text>
+    <rect x="264" y="226" width="86" height="32" rx="16" fill="#123039"/><text x="307" y="247" text-anchor="middle" fill="#fbbf65">Redis</text>
+    <rect x="360" y="226" width="112" height="32" rx="16" fill="#123039"/><text x="416" y="247" text-anchor="middle" fill="#45e4c3">MongoDB</text>
+    <rect x="482" y="226" width="96" height="32" rx="16" fill="#123039"/><text x="530" y="247" text-anchor="middle" fill="#60a5fa">Docker</text>
+    <rect x="588" y="226" width="86" height="32" rx="16" fill="#123039"/><text x="631" y="247" text-anchor="middle" fill="#fbbf65">ESP32</text>
+  </g>
+  <!-- turbines -->
+  <g stroke-linecap="round">
+    <line x1="930" y1="120" x2="930" y2="270" stroke="#2b4a54" stroke-width="7"/>
+    <g class="r1" stroke="#45e4c3" stroke-width="7">
+      <line x1="930" y1="120" x2="930" y2="52"/><line x1="930" y1="120" x2="989" y2="154"/><line x1="930" y1="120" x2="871" y2="154"/>
+    </g>
+    <circle cx="930" cy="120" r="8" fill="#e8f1f2"/>
+    <line x1="1040" y1="150" x2="1040" y2="270" stroke="#2b4a54" stroke-width="6"/>
+    <g class="r2" stroke="#60a5fa" stroke-width="6">
+      <line x1="1040" y1="150" x2="1040" y2="96"/><line x1="1040" y1="150" x2="1087" y2="177"/><line x1="1040" y1="150" x2="993" y2="177"/>
+    </g>
+    <circle cx="1040" cy="150" r="7" fill="#e8f1f2"/>
+    <line x1="1130" y1="110" x2="1130" y2="270" stroke="#2b4a54" stroke-width="6"/>
+    <g class="r3" stroke="#fbbf65" stroke-width="6">
+      <line x1="1130" y1="110" x2="1130" y2="56"/><line x1="1130" y1="110" x2="1177" y2="137"/><line x1="1130" y1="110" x2="1083" y2="137"/>
+    </g>
+    <circle cx="1130" cy="110" r="7" fill="#e8f1f2"/>
+  </g>
+  <text x="930" y="292" class="t" font-size="13" text-anchor="middle" fill="#5f8089">T101</text>
+  <text x="1040" y="292" class="t" font-size="13" text-anchor="middle" fill="#5f8089">T102</text>
+  <text x="1130" y="292" class="t" font-size="13" text-anchor="middle" fill="#5f8089">T103</text>
+</svg>
