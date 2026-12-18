@@ -1,0 +1,5 @@
+FROM python:3.12-slim
+WORKDIR /app
+RUN pip install --no-cache-dir 'numpy>=1.26,<3' 'paho-mqtt>=2,<3' tzdata
+COPY generators/ /app/generators/
+ENV PYTHONUNBUFFERED=1 MQTT_HOST=host.docker.internal MQTT_PORT=1883 ENERGIA_DEMO_DIR=/demo

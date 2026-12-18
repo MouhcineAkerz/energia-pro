@@ -1,0 +1,2 @@
+mongomock>=4.1
+fakeredis>=2.20

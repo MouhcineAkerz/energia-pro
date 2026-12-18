@@ -1,0 +1,20 @@
+# Hybrid orchestration: existing MongoDB, Redis and Mosquitto stay unchanged.
+name: energia-generators
+x-generator: &generator
+  build:
+    context: .
+    dockerfile: Dockerfile.generators
+  image: energia-generators:3.0
+  restart: unless-stopped
+  volumes:
+    - ./demo_state:/demo:ro
+services:
+  t101:
+    <<: *generator
+    command: ["python", "-u", "/app/generators/Turibne_101_Data_Generator.py"]
+  t102:
+    <<: *generator
+    command: ["python", "-u", "/app/generators/Turibne_102_Data_Generator.py"]
+  t103:
+    <<: *generator
+    command: ["python", "-u", "/app/generators/Turibne_103_Data_Generator.py"]

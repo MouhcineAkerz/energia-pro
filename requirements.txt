@@ -1,0 +1,10 @@
+pymongo>=4.10,<5
+openai>=1.68
+keyring>=25
+redis>=5
+paho-mqtt>=2,<3
+tzdata
+
+scikit-learn>=1.5,<2
+reportlab>=4,<5
+numpy>=1.26
