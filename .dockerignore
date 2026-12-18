@@ -1,0 +1,4 @@
+*
+!Dockerfile.generators
+!generators/
+!generators/*.py
